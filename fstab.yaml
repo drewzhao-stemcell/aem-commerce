@@ -3,3 +3,4 @@ mountpoints:
   /:
     url: https://content.da.live/drewzhao-stemcell/aem-commerce/
     type: markup
+    suffix: ".html"
